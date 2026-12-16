@@ -1,0 +1,11 @@
+question,expected_answer,source_doc,expected_citation
+What is the monthly premium for auto policy?,$450 per month,policy_doc_1.pdf,Section 2.1
+What is the deductible for home insurance?,$1000 deductible,policy_doc_2.pdf,Section 3.4
+How to file a claim after an accident?,Call 1-800-555-0100 within 24 hours,claims_guide.pdf,Page 5
+What is covered under comprehensive auto?,Theft fire vandalism and glass damage,policy_doc_1.pdf,Section 4.2
+What is the grace period for premium payment?,15 days grace period,policy_doc_1.pdf,Section 2.5
+Does home policy cover flood damage?,No flood requires separate policy,policy_doc_2.pdf,Section 5.1
+What is the refund policy on cancellation?,Pro-rated refund minus $50 fee,policy_doc_1.pdf,Section 6.3
+How long does claim settlement take?,7-10 business days after documents,claims_guide.pdf,Page 8
+What documents needed for claim?,Police report photos and policy number,claims_guide.pdf,Page 6
+Is roadside assistance included?,Yes for comprehensive plans only,policy_doc_1.pdf,Section 4.5
