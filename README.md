@@ -9,7 +9,7 @@ Self-directed Quality Engineering project to test a RAG-based chatbot for Insura
 - Answer Consistency - Same question 3x, does answer stay stable?
 
 ## Files
-- `golden_dataset.csv` - 20 questions with expected answer + source
+- `golden_dataset.csv` - 10 questions with expected answer + source
 - `llm_as_judge.py` - LLM-as-Judge rubric scoring (1-5)
 - `test_llm_evaluation.py` - Pytest tests for groundedness, citation, hallucination
 
